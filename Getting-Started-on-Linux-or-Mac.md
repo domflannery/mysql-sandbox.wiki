@@ -62,4 +62,4 @@ user@host ~/projects/mysql-sandbox $ vagrant ssh db2
 user@host ~/projects/mysql-sandbox $ vagrant ssh ansible
 ```
 
-If you did the above correctly, you should have 3 terminal tabs open to each of the three vm's. The db* vm's will be used to play around with MySQL. The ansible vm is used for the setup of MySQL. You're now ready to learn about how to use the special ansible vm to do the MySQL setup.
+If you did the above correctly, you should have 3 terminal tabs open to each of the three vm's. The db* vm's will be used to play around with MySQL. The ansible vm is used for the setup of MySQL. You're now ready to learn about how to use the special [ansible](https://github.com/domflannery/mysql-sandbox/wiki/MySQL-Setup-with-Ansible) vm to do the MySQL setup.
