@@ -45,3 +45,21 @@ user@host ~/projects/mysql-sandbox $ vagrant global-status
 ```
 
 The above command will tell you the status of VM's running on the host machine. 
+
+### Accessing the vm's
+
+To access the vm's, open as many terminal tabs as needed and cd to the same directory that the Vagrantfile is in and run the following commands, one for each tab.
+
+```bash
+user@host ~/projects/mysql-sandbox $ vagrant ssh db1
+```
+
+```bash
+user@host ~/projects/mysql-sandbox $ vagrant ssh db2
+```
+
+```bash
+user@host ~/projects/mysql-sandbox $ vagrant ssh ansible
+```
+
+If you did the above correctly, you should have 3 terminal tabs open to each of the three vm's. The db* vm's will be used to play around with MySQL. The ansible vm is used for the setup of MySQL. You're now ready to learn about how to use the special ansible vm to do the MySQL setup.
