@@ -1,4 +1,4 @@
-After you've installed the software from the Required Software page and cloned or download the mysql-sandbox repo, it's pretty easy to use.
+After you've installed the software from the [Required Software](https://github.com/domflannery/mysql-sandbox/wiki/Required-Software) page and cloned or download the mysql-sandbox repo, it's pretty easy to use.
 
 First, you'd open a terminal and cd to the location of the sandbox. You'll want to ensure you're in the directory that contains the Vagrantfile. Once there, you can start, stop, destroy vm's as you wish.
 
