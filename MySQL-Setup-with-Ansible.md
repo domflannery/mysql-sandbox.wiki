@@ -20,3 +20,26 @@ With varying ansible options, you can install MySQL or Percona 5.5, 5.6, 5.7 as 
 
 After running the above command, it'll go through and install and configure Percona's 5.7 version of MySQL. This is just a base install with very limited changes to the default configuration. It'll also set up the root user with a password of MyNewPass6^ as the initial password. Since these vm's are meant to be created and destroyed often as proof of concepts and learning, there is no need to change this password. If you chose to use the ansible scripts for non-POC servers, such as production servers, please make sure you remove this logic and set you're own secure password.
 
+### Understanding different variants and versions
+
+To change the variant and/or version, you add the --extra-vars flag and specify what you'd like it to be. As mentioned before, the default mysql_variant = percona and the default mysql_version = 57, notice I've omitted the period between 5 and 7.
+
+#### Changing just the variant to MySQL and leaving the default as 57.
+
+```bash
+[vagrant@ansible ansible]$ ansible-playbook database.yml -i inventory --extra-vars "mysql_variant=mysql"
+```
+
+#### Changing the variant to MySQL and the version to be 56.
+
+```bash
+[vagrant@ansible ansible]$ ansible-playbook database.yml -i inventory --extra-vars "mysql_variant=mysql mysql_version=56"
+```
+
+#### MariaDB
+For MariaDB, the mysql_version has no impact and will only install the latest version of MariaDB at this time. So the command to install MariaDB is like so.
+
+```bash
+[vagrant@ansible ansible]$ ansible-playbook database.yml -i inventory --extra-vars "mysql_variant=mariadb"
+```
+
