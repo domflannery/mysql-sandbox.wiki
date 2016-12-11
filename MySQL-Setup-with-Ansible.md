@@ -1,4 +1,4 @@
-Before you're ready to setup MySQL with ansible, you'll want to make sure you've installed the [required software](https://github.com/domflannery/mysql-sandbox/wiki/Required-Software) and have started the vm's for your given platform, [Linux/Mac](https://github.com/domflannery/mysql-sandbox/wiki/Getting-Started-on-Linux-or-Mac) or Windows. This page assumes you have at least one of the db* vm's running as well as the ansible vm and are able to ssh into these.
+Before you're ready to setup MySQL with ansible, you'll want to make sure you've installed the [required software](https://github.com/domflannery/mysql-sandbox/wiki/Required-Software) and have started the vm's for your given platform, [Linux/Mac](https://github.com/domflannery/mysql-sandbox/wiki/Getting-Started-on-Linux-or-Mac) or [Windows](https://github.com/domflannery/mysql-sandbox/wiki/Getting-Started-on-Windows). This page assumes you have at least one of the db* vm's running as well as the ansible vm and are able to ssh into these.
 
 From the vagrant vm, first cd to the shared ansible directory.
 
