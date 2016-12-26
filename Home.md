@@ -1,1 +1,1 @@
-Welcome to the mysql-sandbox wiki!
+Welcome to the mysql-sandbox wiki! This sandbox is an easy to use sandbox that requires Vagrant and Virtualbox, also putty for Windows users. I created it to quickly and easily test different MySQL setups, specifically replication setups, as well as for teaching purposes.
