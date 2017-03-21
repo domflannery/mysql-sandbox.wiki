@@ -40,10 +40,10 @@ To change the variant and/or version, you add the --extra-vars flag and specify 
 As you can see in the above examples, we need to add hosts=dbs to each command. This says to do the same thing on all available hosts that are tagged with dbs in the inventory file. If you want to install different versions, you simply need to list them out like so.
 
 ```bash
-[vagrant@ansible ansible]$ ansible-playbook database.yml -i inventory --extra-vars "mysql_variant=mysql mysql_version=56 hosts=db1
+[vagrant@ansible ansible]$ ansible-playbook database.yml -i inventory --extra-vars "mysql_variant=mysql mysql_version=56 hosts=db1"
 ```
 ```bash
-[vagrant@ansible ansible]$ ansible-playbook database.yml -i inventory --extra-vars "mysql_variant=mysql mysql_version=57 hosts=db2,db3
+[vagrant@ansible ansible]$ ansible-playbook database.yml -i inventory --extra-vars "mysql_variant=mysql mysql_version=57 hosts=db2,db3"
 ```
 #### MariaDB
 For MariaDB, the mysql_version has no impact and will only install the latest version of MariaDB at this time. So the command to install MariaDB is like so.
