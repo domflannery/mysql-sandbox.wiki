@@ -3,3 +3,9 @@ The course is entirely dedicated to querying for data in MySQL. I've created it 
 
 After the sandbox is set up, we'll first look at writing your first query to get you familiar with the syntax. Once you've seen the syntax of a MySQL query, we'll quickly start building upon the basic syntax and looking at things like EXPLAIN, which will tell you how the query will perform. We'll discuss comparison operators in MySQL as well as indexes and why they're important. I'll discuss what the information_schema is, how to query it as well as how it can help you get a better understanding of the structure of the database. 
 
+We'll then take a look at Subqueries, JOINs and UNIONs in MySQL. We'll discuss what a subquery is, how and when to use it. After that, we'll discuss things such as INNER JOIN, LEFT JOIN and what a STRAIGHT_JOIN is. We'll discuss index hinting and how they can help or hurt your queries. We'll talk about what a derived table is as well as how to avoid writing cartesian joins. After that, we'll discuss what UNIONs are as well as how to write them.
+
+In the section for control flow functions, I'll walk you through how to use conditional logic such as IF(), NULLIF(), IFNULL() and CASE...WHEN...THEN to control the flow of your query. We'll then move on to the section about grouping and aggregating data in MySQL. Grouping and aggregating is essential part of writing report type queries. 
+
+Towards the end of the course, we'll discuss lots of different built in functions of MySQL including date/time functions to add and subtract dates, formatting of date and times. We'll also take a look at manipulating dates and times. After that we'll look at string functions to learn how we can join strings together using CONCAT(). We'll learn about comparing strings, replacing strings and modifying strings.
+
