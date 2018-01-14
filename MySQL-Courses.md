@@ -9,3 +9,12 @@ In the section for control flow functions, I'll walk you through how to use cond
 
 Towards the end of the course, we'll discuss lots of different built in functions of MySQL including date/time functions to add and subtract dates, formatting of date and times. We'll also take a look at manipulating dates and times. After that we'll look at string functions to learn how we can join strings together using CONCAT(). We'll learn about comparing strings, replacing strings and modifying strings.
 
+[MySQL Replication (Beginner)](https://www.udemy.com/mysql-replication-beginner/?couponCode=GITHUB73) $25.00 - 
+In the MySQL Replication course, I use my custom sandbox to make it much quicker and easier to setup different virtual servers using Vagrant, VirtualBox and Ansible. It's essential in this course that you follow along with the different setups at the beginning of each section to ensure that you're setup is the exact same as mine.
+
+Once you understand the sandbox, we'll work through the basics of MySQL replication starting with a simple master/slave setup using statement based replication. We'll discuss what asynchronous replication is, we'll briefly go over what the binlogs and relay logs are. We'll take a look at how you can setup different user permissions on a master vs a replica. We'll also discuss things like how a non-deterministic function using statement based replication can cause you different results on your master and replica. We'll finish the section by looking at some examples that can cause things like accidental data drift.
+
+After that, we'll walk through the same setup as before, only this time, we'll use ROW based replication. I do this to show how ROW based replication can be a much better choice if you're concerned about things like non-deterministic functions or accidental data drift. We'll also cover the disadvantages of ROW based replication vs. Statement based replication.
+
+Finally, we'll walk through setting up ROW based replication when the database already has data. We'll learn how to lock the tables, get the backup to restore on the replica as well as starting replication. We'll finish this section and the course by taking a deep dive into seconds_behind_master and what it truly means. You'll likely be surprised at what you learn in this section and I use tools to demonstrate how network latency can make it look like your replica isn't behind, when in reality it really is.
+
